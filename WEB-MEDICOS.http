@@ -1,0 +1,6 @@
+@WEB_MEDICOS_HostAddress = http://localhost:5044
+
+GET {{WEB_MEDICOS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
